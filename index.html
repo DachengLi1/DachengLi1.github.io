@@ -2,7 +2,7 @@
 <html>
 
 <head>
-  <meta name=viewport content=“width=800”>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
   <style type="text/css">
     /* Template from Han Guo */
@@ -163,10 +163,21 @@
       font-size: 18px;
       margin-bottom: 10px;
     }
+
+    /* Keep the original desktop template; fit its tables on small screens. */
+    .news-container:focus-visible { outline: 2px solid #5591CE; outline-offset: 3px; }
+    @media (max-width: 820px) {
+      table[width="800"] { width: 100%; max-width: 800px; }
+      td { overflow-wrap: anywhere; }
+    }
+    @media (max-width: 540px) {
+      .profile-table > tbody > tr > td { display: block; width: auto; }
+      .profile-table img { display: block; max-width: 220px; margin: 0 auto; }
+    }
   </style>
   <link rel="icon" type="image/png" href="seal_icon.png">
   <title>Dacheng Li</title>
-  <meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <link href='https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
   <script src="./utils.js"></script>
 </head>
@@ -194,7 +205,7 @@
   <table width="800" border="0" align="center" cellspacing="0" cellpadding="0">
     <tr>
       <td>
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+        <table class="profile-table" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
           <tr>
             <td width="67%" valign="middle">
               <p align="center">
@@ -248,14 +259,17 @@
                 <br>
                 <span class="research-interests"> Large Language Models:</span> <a href="https://arxiv.org/pdf/2306.05685"> LLM-as-a-judge (Neurips'23)</a> is one of the foundations of LLMs applications. <a href="https://openreview.net/pdf?id=LywifFNXV5">LongChat (Neurips'23 workshop)</a> is a long-context LLM.
                 <br>
-                <span class="research-interests"> Large Reasoning Models:</span> <a href="https://arxiv.org/pdf/2502.07374">Sky-T1 (Arxiv'25)</a> is an open large reasoning model with o1 performance trained within academic budget. <a href="https://arxiv.org/pdf/2502.14382">S* (Arxiv'25)</a> is a simple and extensible test time scaling framework for code generation. <a href="https://arxiv.org/pdf/2502.08235">Overthinking (Arxiv'25)</a> reveals the Reasoning-Action Dilemma in
+                <span class="research-interests"> Large Reasoning Models:</span> <a href="https://arxiv.org/pdf/2502.07374">Sky-T1 (EMNLP'25 Findings)</a> is an open large reasoning model with o1 performance trained within academic budget. <a href="https://arxiv.org/pdf/2502.14382">S* (EMNLP'25 Findings)</a> is a simple and extensible test time scaling framework for code generation. <a href="https://arxiv.org/pdf/2502.08235">Overthinking (Arxiv'25)</a> reveals the Reasoning-Action Dilemma in
                 Agentic Tasks. 
                 <br>
-                <span class="research-interests"> Computer Vision:</span> <a href="https://arxiv.org/pdf/2011.10063">DC-VAE (CVPR'21)</a> is the first VAE that can perform image synthesis at GAN level. <a href="https://arxiv.org/pdf/2502.06155">Efficient-Vdit (Arxiv'25)</a> and <a href="https://arxiv.org/pdf/2502.01776">SparseVideoGen (Arxiv'25)</a> are efficient video generation models.
+                <span class="research-interests"> Learning Agents:</span> <a href="https://novasky-ai.notion.site/skyrl-v01">SkyRL (2025)</a> and <a href="https://arxiv.org/abs/2511.16108">SkyRL-Agent (2025)</a> provide modular RL infrastructure and multi-turn agent training. <a href="https://openreview.net/forum?id=t2MIMXJq3W">KTPO (COLM'26)</a> studies test-time policy optimization for discovery; <a href="https://openreview.net/forum?id=uFOIp7fRaE">RLEM (COLM'26 workshop)</a> learns external memory. <a href="https://arxiv.org/abs/2610.36848">Evolving Agent Teams (NeurIPS'26)</a>, <a href="https://arxiv.org/abs/2610.28914">D-Skill (2026)</a>, and <a href="https://arxiv.org/abs/2609.36802">EasyPPO (2026)</a> explore agent collaboration, skill distillation, and stable RL training.
                 <br>
-                <span class="research-interests"> Visual Language Models:</span> <a href="https://arxiv.org/pdf/2409.04429"> VILA-U (ICLR'25)</a> and <a href="https://arxiv.org/pdf/2412.04468"> NVILA (Arxiv'25)</a> are efficient visual language models.
+                <span class="research-interests"> Computer Vision:</span> <a href="https://arxiv.org/pdf/2011.10063">DC-VAE (CVPR'21)</a> is the first VAE that can perform image synthesis at GAN level. <a href="https://arxiv.org/pdf/2502.06155">Efficient-vDiT (ICML'25 workshop)</a> and <a href="https://arxiv.org/pdf/2502.01776">SparseVideoGen (ICML'25)</a> are efficient video generation models.
                 <br>
-                <span class="research-interests"> Evaluation:</span> <a href="https://arxiv.org/pdf/2403.04132"> Chatbot Arena (ICML'24)</a> is one of the most influential LLM chatbot evaluation platform. <a href="https://openreview.net/pdf?id=LywifFNXV5">LongEval (Neurips'23 workshop)</a> is a long-context LLM evaluation platform. <a href="https://arxiv.org/pdf/2406.14598">Sorry-Bench (ICLR'25)</a> is a systematic evaluation of LLM refusal.
+                <span class="research-interests"> Visual Language Models:</span> <a href="https://arxiv.org/pdf/2409.04429"> VILA-U (ICLR'25)</a> and <a href="https://arxiv.org/pdf/2412.04468"> NVILA (CVPR'25)</a> are efficient visual language models.
+                <br>
+                <span class="research-interests"> Evaluation:</span> <a href="https://arxiv.org/pdf/2403.04132"> Chatbot Arena (ICML'24)</a> is one of the most influential LLM chatbot evaluation platform. <a href="https://openreview.net/pdf?id=LywifFNXV5">LongEval (Neurips'23 workshop)</a> is a long-context LLM evaluation platform. <a href="https://arxiv.org/pdf/2406.14598">Sorry-Bench (ICLR'25)</a> is a systematic evaluation of LLM refusal. <a href="https://arxiv.org/abs/2502.20694">WorldModelBench (NeurIPS'25)</a> evaluates video generation as world modeling; <a href="https://arxiv.org/abs/2610.29932">FrontierCS 2 (2026)</a> benchmarks computer science R&amp;D.
+                <br><br><a href="publications.html">More publications</a>
               </p>
             </td>
           </tr>
@@ -269,6 +283,9 @@
             <td width="100%" valign="middle">
               <heading>Honors and Awards</heading>
               <ul style="margin: 0; padding-left: 20px;">
+                <li>a16z GPU Compute Program, 2026</li>
+                <li><a href="https://www.laude.org/updates/slingshots-one">Laude Slingshots Grant</a> (SkyRL team), 2025</li>
+                <li><a href="https://www.mayfield.com/meet-the-2025-mayfield-ai-garage-winning-teams-at-berkeley/">Mayfield AI Garage at Berkeley</a> (NovaSky team), 2025</li>
                 <li>Amazon AI Fellowship, 2025</li>
                 <li><a href="https://blogs.nvidia.com/blog/graduate-fellowship-recipients-2025-2026/">Nvidia Graduate Fellowship Finalist</a>, 2025-2026</li>
                 <li><a href="https://www.amd.com/en/amd-research-awards"> AMD AI & HPC Cluster Award</a>, 2025</li>
@@ -291,39 +308,27 @@
           </tr>
         </table>
 
-        <!-- Student Recruitment -->
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr>
-            <td width="100%" valign="middle">
-              <heading>Mentorship</heading>
-              <ul style="margin: 0; padding-left: 20px;">
-                <li>Please fill out this <a href="https://docs.google.com/forms/d/1up3XPz_-fcihmxu7vRQquGUafPA5wBr6yOtAodZ35gM/edit">form</a> and send an email</li>
-                <li>Mentored students:
-                  <ul style="margin: 5px 0; padding-left: 20px;">
-                    <li>Alex Cao (Undergraduate at UC Berkeley → 5th year master at UC Berkeley)</li>
-                  </ul>
-                </li>
-              </ul>
-            </td>
-          </tr>
-        </table>
-
   <!-- News section at the very end -->
   <table width="800" border="0" align="center" cellspacing="0" cellpadding="20">
     <tr>
       <td width="100%" valign="middle">
-        <heading>News</heading>
-        <div class="news-container" style="max-height: none; background-color: transparent; border: none; box-shadow: none;">
+        <heading id="news">News</heading>
+        <section class="news-container" tabindex="0" aria-labelledby="news" style="max-height: 300px; background-color: transparent; border: none; box-shadow: none;">
           <ul style="margin: 0; padding-left: 20px;">
+          <li> 2026-10 New work: <a href="https://arxiv.org/abs/2610.36848">Evolving Agent Teams (NeurIPS 2026)</a>, <a href="https://arxiv.org/abs/2610.29932">FrontierCS 2</a>, and <a href="https://arxiv.org/abs/2610.28914">D-Skill</a>.</li>
+          <li> 2026-9 <a href="https://openreview.net/forum?id=t2MIMXJq3W">KTPO</a> at COLM 2026; <a href="https://arxiv.org/abs/2609.36802">EasyPPO</a> preprint available.</li>
+          <li> 2026-8 <a href="https://openreview.net/forum?id=uFOIp7fRaE">RLEM</a> at the COLM 2026 Efficient Reasoning Workshop.</li>
+          <li> 2025-11 <a href="https://arxiv.org/abs/2511.16108">SkyRL-Agent</a>: efficient RL training for multi-turn LLM agents.</li>
           <li> 2025-9 WorldModelBench is accepted to Neurips'25. </li>
           <li> 2025-8 Received Amazon Scholarship. Thanks Amazon! </li>
           <li> 2025-8 S* and Sky-T1 are accepted to EMNLP'25 Findings.</li>
+          <li> 2025-6 Released <a href="https://novasky-ai.notion.site/skyrl-v01">SkyRL-v0.1</a>, a modular RL framework for training LLMs.</li>
           <li> 2025-5 Released <a href="https://novasky-ai.notion.site/skyrl-v0" > skyrl-v0</a>, a framework and model for Long-horizon RL (e.g., SWE). </li>
           <li> 2025-2 Released <a href="https://arxiv.org/pdf/2502.20694" > WorldModelBench</a>, a benchmark for video world model. </li>
           <li> 2025-2 Released <a href="https://arxiv.org/pdf/2502.14382" > S*</a>, a simple and extensible test time scaling framework for code generation. </li>
           <li> 2025-1 Released <a href="https://novasky-ai.github.io/posts/sky-t1/" > Sky-T1-32B-Preview </a>, a fully open-sourced reasoning model.  </li>
           <li> 2025-1 Started <a href="https://novasky-ai.github.io/posts/about-us/" > NovaSky </a> that targets the next-generation of open AI models.  </li>
-          <li> 2025-1 <a href="https://arxiv.org/pdf/2408.10188">LongVILA</a>, <a href="https://arxiv.org/pdf/2409.04429">VILA-U</a>, and <a href="https://arxiv.org/pdf/2502.06155">Sorry-Bench</a> are accepted to ICLR'25.  </li>
+          <li> 2025-1 <a href="https://arxiv.org/pdf/2408.10188">LongVILA</a>, <a href="https://arxiv.org/pdf/2409.04429">VILA-U</a>, and <a href="https://arxiv.org/abs/2406.14598">Sorry-Bench</a> are accepted to ICLR'25.  </li>
           <li> 2024-12 Honored to receive the finalist award from <a href="https://blogs.nvidia.com/blog/graduate-fellowship-recipients-2025-2026/" > Nvidia 2025-2026 Fellowship</a>.  </li>
           <li> 2024-08 Released <a href="https://www.arxiv.org/pdf/2408.10188"> LongVila</a>, a seris of long-context VLM for videos. </li>
           <li> 2024-08 Released <a href="https://arxiv.org/pdf/2408.03561"> Marill</a>, an efficient MPC framework for LLMs, extending the idea in MPCFormer. </li>
@@ -332,7 +337,7 @@
           <li> 2024-05 <a href="https://arxiv.org/pdf/2403.04132"> Chatbot Arena</a> is accepted to <i>ICML'2024</i>. </li>
           <li> 2024-03 <a href="https://arxiv.org/pdf/2401.00588"> VTC</a> is accepted to <i>OSDI'2024</i>. </li>
           <li> 2024-02 <a href="https://arxiv.org/pdf/2311.03285"> S-lora</a> and <a href="https://proceedings.mlsys.org/paper_files/paper/2024/file/71381211d0abef73ed1887b83c4547b1-Paper-Conference.pdf"> MCBench</a> are accepted to <i>MLsys'2024</i>. </li>
-          <li> 2023-09 The official paper of <a href="https://lmsys.org/blog/2023-03-30-vicuna/">Vicuna</a> (<a href="https://arxiv.org/pdf/2306.05685">LLM-as-a-judge</a>) is accepted to <i>Neurips'2024</i>. </li>
+          <li> 2023-09 The official paper of <a href="https://lmsys.org/blog/2023-03-30-vicuna/">Vicuna</a> (<a href="https://arxiv.org/pdf/2306.05685">LLM-as-a-judge</a>) is accepted to <i>NeurIPS'2023</i>. </li>
           <li> 2023-08 Joined Google as a student researcher, working on LLMs evaluation. </li>
           <li> 2023-06 Released a series of long-context models and evaluation toolkits <a href="https://github.com/DachengLi1/LongChat">LongChat</a>. </li>
           <li> 2023-04 Released a compact open-sourced chatbot <a href="https://github.com/lm-sys/FastChat">FastChat-T5</a>.</li>
@@ -341,7 +346,7 @@
           <li> 2022-10 <a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/2b4bfa1cebe78d125fefd7ea6ffcfc6d-Paper-Conference.pdf">AMP</a> is accepeted at <i>Neurips'2022</i>. </li>
           <li> 2021-03 <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Parmar_Dual_Contradistinctive_Generative_Autoencoder_CVPR_2021_paper.pdf">DC-VAE</a> is accepted at <i>CVPR'2021</i>. </li>
           </ul>
-        </div>
+        </section>
       </td>
     </tr>
   </table>

@@ -1,10 +1,10 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html>
 <head>
-  <meta name=viewport content="width=800">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
   <title>Publications - Dacheng Li</title>
-  <meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <link href='https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
   <link rel="icon" type="image/png" href="seal_icon.png">
   <script src="./utils.js"></script>
@@ -21,6 +21,16 @@
       height: 200px;
       object-fit: cover;
       margin-bottom: 20px;
+    }
+
+    /* Keep the original desktop template; fit its tables on small screens. */
+    .news-container:focus-visible { outline: 2px solid #5591CE; outline-offset: 3px; }
+    @media (max-width: 820px) {
+      table[width="800"] { width: 100%; max-width: 800px; }
+      td { overflow-wrap: anywhere; }
+    }
+    @media (max-width: 540px) {
+      td[id$="-img"], td[id$="-txt"], td.publication-copy { display: block; width: auto; }
     }
   </style>
 </head>
@@ -58,6 +68,96 @@
 
         <!-- Publications List -->
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <!-- New papers and technical writing, checked against Scholar and primary sources. -->
+          <tr class="added-publication">
+            <td width="25%" id="paper-00-img"><a href="figures/publications/paper-00.png"><img src="figures/publications/paper-00.png" alt="Evolving Agent Teams — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2610.36848"><span>Evolving Agent Teams</span></a><br><em>NeurIPS 2026</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-01-img"><a href="figures/publications/paper-01.png"><img src="figures/publications/paper-01.png" alt="FrontierCS 2: A Benchmark for Computer Science R&amp;D — method / framework (Figure 3)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2610.29932"><span>FrontierCS 2: A Benchmark for Computer Science R&amp;D</span></a><br><em>Preprint · 2026</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-02-img"><a href="figures/publications/paper-02.png"><img src="figures/publications/paper-02.png" alt="D-Skill: Distilling Teacher Knowledge through Agent Skills — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2610.28914"><span>D-Skill: Distilling Teacher Knowledge through Agent Skills</span></a><br><em>Preprint · 2026</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-03-img"><a href="figures/publications/paper-03.png"><img src="figures/publications/paper-03.png" alt="EasyPPO: Stabilizing the Critic Is Key — method / framework (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2609.36802"><span>EasyPPO: Stabilizing the Critic Is Key</span></a><br><em>Preprint · 2026</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-04-img"><a href="figures/publications/paper-04.png"><img src="figures/publications/paper-04.png" alt="KTPO: K-Step Test-Time Policy Optimization for Long-Horizon Discovery — method / framework (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://openreview.net/forum?id=t2MIMXJq3W"><span>KTPO: K-Step Test-Time Policy Optimization for Long-Horizon Discovery</span></a><br><em>COLM 2026</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-05-img"><!-- Original figure pending: OpenReview currently requires browser verification. --></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://openreview.net/forum?id=uFOIp7fRaE"><span>RLEM: Reinforcement Learning for External Memory</span></a><br><em>COLM 2026 · Efficient Reasoning Workshop</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-06-img"><!-- Original figure pending: OpenReview currently requires browser verification. --></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://openreview.net/forum?id=ZBOFr4ryBk"><span>Shepherd: Pattern-Guided Trajectory Selection for Coding Agents on SWE-Bench</span></a><br><em>OpenReview manuscript · 2026</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-07-img"><a href="figures/publications/paper-07.png"><img src="figures/publications/paper-07.png" alt="SkyRL-Agent: Efficient RL Training for Multi-turn LLM Agent — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2511.16108"><span>SkyRL-Agent: Efficient RL Training for Multi-turn LLM Agent</span></a><br><em>Preprint · 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-08-img"><a href="figures/publications/paper-08.png"><img src="figures/publications/paper-08.png" alt="S*: Test Time Scaling for Code Generation — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://aclanthology.org/2025.findings-emnlp.865/"><span>S*: Test Time Scaling for Code Generation</span></a><br><em>Findings of EMNLP 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-09-img"><a href="figures/publications/paper-09.png"><img src="figures/publications/paper-09.png" alt="Language Models Can Easily Learn to Reason from Demonstrations (Sky-T1) — result highlight (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://aclanthology.org/2025.findings-emnlp.866/"><span>Language Models Can Easily Learn to Reason from Demonstrations (Sky-T1)</span></a><br><em>Findings of EMNLP 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-10-img"><a href="figures/publications/paper-10.png"><img src="figures/publications/paper-10.png" alt="WorldModelBench: Judging Video Generation Models As World Models — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2502.20694"><span>WorldModelBench: Judging Video Generation Models As World Models</span></a><br><em>NeurIPS 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-11-img"><a href="figures/publications/paper-11.png"><img src="figures/publications/paper-11.png" alt="Evolving SkyRL into a Highly-Modular RL Framework — method / framework (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://novasky-ai.notion.site/skyrl-v01"><span>Evolving SkyRL into a Highly-Modular RL Framework</span></a><br><em>Technical blog · 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-12-img"><a href="figures/publications/paper-12.png"><img src="figures/publications/paper-12.png" alt="Climbing the Ladder of Reasoning: What LLMs Can-and Still Can’t-Solve after SFT? — result highlight (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2504.11741"><span>Climbing the Ladder of Reasoning: What LLMs Can-and Still Can’t-Solve after SFT?</span></a><br><em>Preprint · 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-13-img"><a href="figures/publications/paper-13.png"><img src="figures/publications/paper-13.png" alt="Sparse VideoGen: Accelerating Video Diffusion Transformers with Spatial-Temporal Sparsity — method / framework (Figure 4)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://proceedings.mlr.press/v267/xi25c.html"><span>Sparse VideoGen: Accelerating Video Diffusion Transformers with Spatial-Temporal Sparsity</span></a><br><em>ICML 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-14-img"><a href="figures/publications/paper-14.png"><img src="figures/publications/paper-14.png" alt="NVILA: Efficient Frontier Visual Language Models — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_NVILA_Efficient_Frontier_Visual_Language_Models_CVPR_2025_paper.html"><span>NVILA: Efficient Frontier Visual Language Models</span></a><br><em>CVPR 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-15-img"><a href="figures/publications/paper-15.png"><img src="figures/publications/paper-15.png" alt="The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks — result highlight (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2502.08235"><span>The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks</span></a><br><em>Preprint · 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-16-img"><a href="figures/publications/paper-16.png"><img src="figures/publications/paper-16.png" alt="Efficient-vDiT: Efficient Video Diffusion Transformers With Attention Tile — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2502.06155"><span>Efficient-vDiT: Efficient Video Diffusion Transformers With Attention Tile</span></a><br><em>ICML 2025 · ES-FoMo III Workshop</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-17-img"><a href="figures/publications/paper-17.png"><img src="figures/publications/paper-17.png" alt="Locality-aware Fair Scheduling in LLM Serving (DLPM) — method / framework (Figure 5)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2501.14312"><span>Locality-aware Fair Scheduling in LLM Serving (DLPM)</span></a><br><em>Preprint · 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-18-img"><a href="figures/publications/paper-18.png"><img src="figures/publications/paper-18.png" alt="LongVILA: Scaling Long-Context Visual Language Models for Long Videos — method / framework (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2408.10188"><span>LongVILA: Scaling Long-Context Visual Language Models for Long Videos</span></a><br><em>ICLR 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-19-img"><a href="figures/publications/paper-19.png"><img src="figures/publications/paper-19.png" alt="VILA-U: a Unified Foundation Model Integrating Visual Understanding and Generation — method / framework (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2409.04429"><span>VILA-U: a Unified Foundation Model Integrating Visual Understanding and Generation</span></a><br><em>ICLR 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-20-img"><a href="figures/publications/paper-20.png"><img src="figures/publications/paper-20.png" alt="SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal — method / framework (Figure 2)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2406.14598"><span>SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal</span></a><br><em>ICLR 2025</em></p></td>
+          </tr>
+          <tr class="added-publication">
+            <td width="25%" id="paper-21-img"><a href="figures/publications/paper-21.png"><img src="figures/publications/paper-21.png" alt="MPC-Minimized Secure LLM Inference (Marill) — method / framework (Figure 1)" loading="lazy" style="max-width: 160px; width: 100%; height: auto;"></a></td>
+            <td valign="top" width="75%" class="publication-copy"><p><a href="https://arxiv.org/abs/2408.03561"><span>MPC-Minimized Secure LLM Inference (Marill)</span></a><br><em>Preprint · 2024</em></p></td>
+          </tr>
+
           <!-- Chatbot Arena -->
           <tr>
             <td width="25%" id="arena_arxiv-img"></td>
@@ -100,8 +200,8 @@
           <script type="text/javascript">
             createProjectElement(
               id = "Slora_arxiv", {
-              title: "S-LoRA: Serving Thousands of Concurrent LoRA Adapters",
-              paper_url: "https://arxiv.org/pdf/2311.03285.pdf",
+              title: "SLoRA: Scalable Serving of Thousands of LoRA Adapters",
+              paper_url: "https://proceedings.mlsys.org/paper_files/paper/2024/hash/906419cd502575b617cc489a1a696a67-Abstract-Conference.html",
               authors: "Ying Sheng*, Shiyi Cao*, <b>Dacheng Li</b>, Coleman Hooper, Nicholas Lee, Shuo Yang, Christopher Chou, Banghua Zhu, Lianmin Zheng, Kurt Keutzer, Joseph E. Gonzalez, Ion Stoica",
               conference: "MLsys'24",
               image: "figures/Slora.png",
@@ -116,10 +216,10 @@
           <script type="text/javascript">
             createProjectElement(
               id = "lightseq_arxiv", {
-              title: "LightSeq: sequence level parallelism for distributed training of long context transformers",
+              title: "DISTFLASHATTN: Distributed Memory-efficient Attention for Long-context LLMs Training",
               paper_url: "https://arxiv.org/pdf/2310.03294.pdf",
               authors: "<b>Dacheng Li*</b>, Rulin Shao*, Anze Xie, Eric P. Xing, Joseph E. Gonzalez, Ion Stoica, Xuezhe Ma, Hao Zhang",
-              conference: "Under submission to ICLR'24",
+              conference: "COLM'24",
               image: "figures/LightSeq.png",
               others: null
             });
