@@ -165,6 +165,12 @@
     }
 
     /* Keep the original desktop template; fit its tables on small screens. */
+    .news-container { overflow-y: scroll; scrollbar-width: thin; scrollbar-color: #c3ccd5 transparent;
+      -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);
+      mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent); }
+    .news-container::-webkit-scrollbar { width: 8px; }
+    .news-container::-webkit-scrollbar-thumb { background: #c3ccd5; border-radius: 4px; }
+    .news-container::-webkit-scrollbar-track { background: transparent; }
     .news-container:focus-visible { outline: 2px solid #5591CE; outline-offset: 3px; }
     @media (max-width: 980px) {
       table[width="960"] { width: 100%; max-width: 800px; }
@@ -402,7 +408,7 @@
     <tr>
       <td width="100%" valign="middle">
         <heading id="news">News</heading>
-        <section class="news-container" tabindex="0" aria-labelledby="news" style="max-height: 300px; background-color: transparent; border: none; box-shadow: none;">
+        <section class="news-container" tabindex="0" aria-labelledby="news" style="max-height: 300px; background-color: transparent; border: none; box-shadow: none; padding: 0 15px 40px 0;">
           <ul style="margin: 0; padding-left: 20px;">
           <li> 2026-10 Released <a href="https://arxiv.org/abs/2610.36848">Evolving Agent Teams</a> (NeurIPS 2026), agent teams for long-running optimization tasks.</li>
           <li> 2026-9 <a href="https://openreview.net/forum?id=t2MIMXJq3W">KTPO</a> is accepted to COLM 2026: test-time policy optimization for long-horizon discovery.</li>
